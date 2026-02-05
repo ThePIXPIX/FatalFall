@@ -1,0 +1,9 @@
+{
+  "name": "FatalFall",
+  "version_number": "0.6.0",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "Falls can now deal 100+ damage, server-enforced.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
